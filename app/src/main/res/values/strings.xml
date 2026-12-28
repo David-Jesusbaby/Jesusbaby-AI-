@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Allows Jesusbaby to perform voice-controlled global actions and tap visible interface labels.</string>
+</resources>
